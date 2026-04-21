@@ -1,0 +1,8 @@
+pytesseract
+pillow
+streamlit
+#chromadb
+#sentence-transformers
+pypdf
+#pandas
+numpy
